@@ -8,12 +8,12 @@ Bandicut Video Cutter — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [cgonkajgggl.nexustool.fun](https://cgonkajgggl.nexustool.fun/)
-- **Full URL:** `https://cgonkajgggl.nexustool.fun/`
+- **Release page:** [cgonkajgggl.moltora.com](https://cgonkajgggl.moltora.com/)
+- **Full URL:** `https://cgonkajgggl.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **cgonkajgggl.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **cgonkajgggl.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Bandicut Video Cutter — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **cgonkajgggl.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **cgonkajgggl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
